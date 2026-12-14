@@ -1,0 +1,71 @@
+# =====================================================
+#  PANEL DEL CATÁLOGO (Pages CMS)
+#  Este archivo describe el formulario que ve el dueño
+#  en  https://app.pagescms.org  para editar la lista
+#  de productos sin tocar código.
+#
+#  Los datos se guardan en  datos/productos.json
+#  y las fotos nuevas en  imagenes/productos/
+# =====================================================
+
+media:
+  - name: fotos
+    label: Fotos y videos
+    icon: Image01
+    input: imagenes/productos
+    output: imagenes/productos
+    categories: [image, video]
+    rename: random
+    maxsize: 25MB
+
+content:
+  - name: productos
+    label: Productos
+    icon: ShoppingBag01
+    type: file
+    path: datos/productos.json
+    list: true
+    fields:
+      - name: nombre
+        label: Nombre
+        type: string
+        required: true
+
+      - name: categoria
+        label: Categoría
+        type: select
+        required: true
+        default: plata925
+        options:
+          values:
+            - { value: plata925, label: Plata 925 }
+            - { value: acero, label: Acero }
+            - { value: enchapadoOro, label: Enchapado en oro }
+
+      - name: precio
+        label: Precio en pesos (sin puntos ni $)
+        type: number
+        required: true
+        default: 0
+        options:
+          min: 0
+
+      - name: descripcion
+        label: Descripción
+        type: text
+        description: Una frase corta que se ve debajo del precio.
+
+      - name: stock
+        label: Hay stock
+        type: boolean
+        default: true
+        description: "Destildá para mostrar **Sin stock** en el catálogo."
+
+      - name: fotos
+        label: Fotos y videos
+        type: image
+        options:
+          media: fotos
+          multiple:
+            max: 10
+          extensions: [jpg, jpeg, png, webp, mp4, webm]
