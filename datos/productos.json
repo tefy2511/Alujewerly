@@ -1,0 +1,154 @@
+[
+  {
+    "nombre": "Collar nudo",
+    "categoria": "plata925",
+    "precio": 106000,
+    "descripcion": "Collar tipo cordón de plata 925",
+    "stock": true,
+    "fotos": ["imagenes/productos/collar-nudo/1.jpg", "imagenes/productos/collar-nudo/2.mp4"]
+  },
+  {
+    "nombre": "Argollas Anto",
+    "categoria": "plata925",
+    "precio": 72900,
+    "descripcion": "Argollas de plata 925",
+    "stock": true,
+    "fotos": ["imagenes/productos/argollas-anto/2.jpg", "imagenes/productos/argollas-anto/1.jpg"]
+  },
+  {
+    "nombre": "Collar flora",
+    "categoria": "plata925",
+    "precio": 0,
+    "descripcion": "Completá la descripción",
+    "stock": true,
+    "fotos": ["imagenes/productos/collar-flora/1.jpg", "imagenes/productos/collar-flora/2.mp4"]
+  },
+  {
+    "nombre": "Anillo gota",
+    "categoria": "plata925",
+    "precio": 0,
+    "descripcion": "Completá la descripción",
+    "stock": true,
+    "fotos": ["imagenes/productos/anillo-gota/1.jpg", "imagenes/productos/anillo-gota/2.mp4"]
+  },
+  {
+    "nombre": "Argollitas heart",
+    "categoria": "plata925",
+    "precio": 0,
+    "descripcion": "Argollitas desmontables",
+    "stock": true,
+    "fotos": ["imagenes/productos/argollitas-heart/3.jpg", "imagenes/productos/argollitas-heart/1.jpg", "imagenes/productos/argollitas-heart/2.jpg"]
+  },
+  {
+    "nombre": "Anillo triple",
+    "categoria": "plata925",
+    "precio": 0,
+    "descripcion": "Completá la descripción",
+    "stock": true,
+    "fotos": ["imagenes/productos/anillo-triple/1.jpg"]
+  },
+  {
+    "nombre": "Anillo tulipán",
+    "categoria": "plata925",
+    "precio": 0,
+    "descripcion": "Completá la descripción",
+    "stock": true,
+    "fotos": ["imagenes/productos/anillo-tulipan/1.jpg", "imagenes/productos/anillo-tulipan/2.mp4"]
+  },
+  {
+    "nombre": "Collar tif",
+    "categoria": "plata925",
+    "precio": 0,
+    "descripcion": "Completá la descripción",
+    "stock": true,
+    "fotos": ["imagenes/productos/collar-tif/1.jpg", "imagenes/productos/collar-tif/2.jpg", "imagenes/productos/collar-tif/3.mp4"]
+  },
+  {
+    "nombre": "Mini argollitas gold",
+    "categoria": "plata925",
+    "precio": 0,
+    "descripcion": "Completá la descripción",
+    "stock": true,
+    "fotos": ["imagenes/productos/mini-argollitas-gold/1.jpg", "imagenes/productos/mini-argollitas-gold/2.mp4"]
+  },
+  {
+    "nombre": "Pasante flor",
+    "categoria": "plata925",
+    "precio": 0,
+    "descripcion": "Completá la descripción",
+    "stock": true,
+    "fotos": ["imagenes/productos/pasante-flor/2.jpg", "imagenes/productos/pasante-flor/1.jpg"]
+  },
+  {
+    "nombre": "Pulsera kali",
+    "categoria": "plata925",
+    "precio": 0,
+    "descripcion": "Completá la descripción",
+    "stock": true,
+    "fotos": ["imagenes/productos/pulsera-kali/1.jpg"]
+  },
+  {
+    "nombre": "Argollas rous",
+    "categoria": "plata925",
+    "precio": 0,
+    "descripcion": "Completá la descripción",
+    "stock": true,
+    "fotos": ["imagenes/productos/argollas-rous/1.jpg", "imagenes/productos/argollas-rous/2.jpg"]
+  },
+  {
+    "nombre": "Cadena double",
+    "categoria": "plata925",
+    "precio": 0,
+    "descripcion": "Acero 316L",
+    "stock": true,
+    "fotos": ["imagenes/productos/cadena-double/1.jpg", "imagenes/productos/cadena-double/2.jpg"]
+  },
+  {
+    "nombre": "Pasantes mariposa",
+    "categoria": "acero",
+    "precio": 0,
+    "descripcion": "Completá la descripción",
+    "stock": true,
+    "fotos": ["imagenes/productos/pasantes-mariposa/1.jpg", "imagenes/productos/pasantes-mariposa/2.jpg", "imagenes/productos/pasantes-mariposa/3.mp4"]
+  },
+  {
+    "nombre": "Anillo maxi corazón",
+    "categoria": "acero",
+    "precio": 0,
+    "descripcion": "Completá la descripción",
+    "stock": true,
+    "fotos": ["imagenes/productos/anillo-maxi-corazon/1.jpg"]
+  },
+  {
+    "nombre": "Cristales chakras",
+    "categoria": "acero",
+    "precio": 0,
+    "descripcion": "Completá la descripción",
+    "stock": true,
+    "fotos": ["imagenes/productos/cristales-chakras/1.jpg"]
+  },
+  {
+    "nombre": "Heart gold",
+    "categoria": "acero",
+    "precio": 0,
+    "descripcion": "Completá la descripción",
+    "stock": true,
+    "fotos": ["imagenes/productos/heart-gold/1.jpg"]
+  },
+  {
+    "nombre": "Cadena clapton trenzada",
+    "categoria": "acero",
+    "precio": 0,
+    "descripcion": "Completá la descripción",
+    "stock": true,
+    "fotos": ["imagenes/productos/cadena-clapton-trenzada/1.jpg"]
+  },
+  {
+    "nombre": "Pasantes laurel",
+    "categoria": "acero",
+    "precio": 0,
+    "descripcion": "Completá la descripción",
+    "stock": true,
+    "fotos": ["imagenes/productos/pasantes-laurel/1.mp4"]
+  }
+]
