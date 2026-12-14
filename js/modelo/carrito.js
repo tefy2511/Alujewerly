@@ -35,6 +35,12 @@ class Carrito {
     return this.items.length === 0;
   }
 
+  // Un producto está disponible si existe y no fue marcado con stock: false
+  estaDisponible(id) {
+    const producto = this.buscarProducto(id);
+    return !!producto && producto.disponible !== false;
+  }
+
   cantidadTotal() {
     return this.items.reduce(function (suma, item) {
       return suma + item.cantidad;
@@ -67,7 +73,8 @@ class Carrito {
 
   // ---------- Cambios ----------
   agregar(id, cantidad) {
-    if (!this.buscarProducto(id)) return false;
+    // No se puede agregar un producto que no existe o que está sin stock
+    if (!this.estaDisponible(id)) return false;
 
     const cantidadAAgregar = cantidad || 1;
     const existente = this.items.find(function (item) {
@@ -130,13 +137,18 @@ class Carrito {
       const guardado = JSON.parse(localStorage.getItem(this.claveGuardado) || "[]");
       if (!Array.isArray(guardado)) return;
 
-      this.items = guardado.filter(
-        (item) =>
+      const carrito = this;
+
+      this.items = guardado.filter(function (item) {
+        return (
           item &&
           typeof item.id === "string" &&
           typeof item.cantidad === "number" &&
-          item.cantidad > 0
-      );
+          item.cantidad > 0 &&
+          // Si el producto ya no existe o quedó sin stock, no se recupera
+          carrito.estaDisponible(item.id)
+        );
+      });
     } catch (error) {
       this.items = [];
     }

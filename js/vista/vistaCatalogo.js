@@ -33,6 +33,12 @@ class VistaCatalogo {
     const accion = boton.dataset.accion;
 
     if (accion === "agregar") {
+      // Un producto sin stock no se puede agregar
+      const producto = this.productos.find(function (p) {
+        return p.id === id;
+      });
+      if (!producto || producto.disponible === false) return;
+
       this.alAgregar(id);
       this.confirmarAgregado(boton);
     } else if (accion === "mover") {
@@ -80,6 +86,7 @@ class VistaCatalogo {
   }
 
   tarjeta(producto) {
+    const disponible = producto.disponible !== false;
     let flechas = "";
 
     if (producto.imagenes.length > 1) {
@@ -92,13 +99,26 @@ class VistaCatalogo {
         '" data-direccion="1" aria-label="Siguiente">›</button>';
     }
 
+    const etiqueta = disponible
+      ? ""
+      : '<span class="etiqueta-stock">Sin stock</span>';
+
+    const botonAgregar = disponible
+      ? '<button class="agregar" data-accion="agregar" data-id="' +
+        producto.id +
+        '">Agregar</button>'
+      : '<button class="agregar" type="button" disabled aria-disabled="true">Sin stock</button>';
+
     return (
-      '<article class="tarjeta">' +
+      '<article class="tarjeta' +
+      (disponible ? "" : " agotada") +
+      '">' +
       '<div class="galeria">' +
       '<div id="medio-' +
       producto.id +
       '" class="medio"></div>' +
       flechas +
+      etiqueta +
       "</div>" +
       '<div id="puntos-' +
       producto.id +
@@ -113,9 +133,7 @@ class VistaCatalogo {
       escaparHtml(producto.descripcion) +
       "</p>" +
       '<div class="acciones">' +
-      '<button class="agregar" data-accion="agregar" data-id="' +
-      producto.id +
-      '">Agregar</button>' +
+      botonAgregar +
       '<a class="consultar" href="' +
       this.armarLinkConsulta(producto.id) +
       '" target="_blank" rel="noopener" data-accion="consultar" data-id="' +
@@ -133,7 +151,10 @@ class VistaCatalogo {
     const zona = document.getElementById("medio-" + producto.id);
     if (!zona) return;
 
-    if (esVideo(ruta)) {
+    // Un producto sin fotos cargadas muestra un cartel
+    if (!ruta) {
+      zona.innerHTML = '<div class="medio-vacio">Foto próximamente</div>';
+    } else if (esVideo(ruta)) {
       zona.innerHTML =
         '<video src="' + ruta + '" controls playsinline preload="metadata"></video>';
     } else {
