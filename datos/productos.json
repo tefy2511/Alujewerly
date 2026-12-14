@@ -1,11 +1,12 @@
-[
+﻿[
   {
     "nombre": "Collar nudo",
     "categoria": "plata925",
     "precio": 106000,
     "descripcion": "Collar tipo cordón de plata 925",
     "stock": true,
-    "fotos": ["imagenes/productos/collar-nudo/1.jpg", "imagenes/productos/collar-nudo/2.mp4"]
+    "fotos": ["imagenes/productos/collar-nudo/1.jpg"],
+    "videos": ["imagenes/productos/collar-nudo/2.mp4"]
   },
   {
     "nombre": "Argollas Anto",
@@ -13,7 +14,8 @@
     "precio": 72900,
     "descripcion": "Argollas de plata 925",
     "stock": true,
-    "fotos": ["imagenes/productos/argollas-anto/2.jpg", "imagenes/productos/argollas-anto/1.jpg"]
+    "fotos": ["imagenes/productos/argollas-anto/2.jpg", "imagenes/productos/argollas-anto/1.jpg"],
+    "videos": []
   },
   {
     "nombre": "Collar flora",
@@ -21,7 +23,8 @@
     "precio": 0,
     "descripcion": "Completá la descripción",
     "stock": true,
-    "fotos": ["imagenes/productos/collar-flora/1.jpg", "imagenes/productos/collar-flora/2.mp4"]
+    "fotos": ["imagenes/productos/collar-flora/1.jpg"],
+    "videos": ["imagenes/productos/collar-flora/2.mp4"]
   },
   {
     "nombre": "Anillo gota",
@@ -29,7 +32,8 @@
     "precio": 0,
     "descripcion": "Completá la descripción",
     "stock": true,
-    "fotos": ["imagenes/productos/anillo-gota/1.jpg", "imagenes/productos/anillo-gota/2.mp4"]
+    "fotos": ["imagenes/productos/anillo-gota/1.jpg"],
+    "videos": ["imagenes/productos/anillo-gota/2.mp4"]
   },
   {
     "nombre": "Argollitas heart",
@@ -37,7 +41,8 @@
     "precio": 0,
     "descripcion": "Argollitas desmontables",
     "stock": true,
-    "fotos": ["imagenes/productos/argollitas-heart/3.jpg", "imagenes/productos/argollitas-heart/1.jpg", "imagenes/productos/argollitas-heart/2.jpg"]
+    "fotos": ["imagenes/productos/argollitas-heart/3.jpg", "imagenes/productos/argollitas-heart/1.jpg", "imagenes/productos/argollitas-heart/2.jpg"],
+    "videos": []
   },
   {
     "nombre": "Anillo triple",
@@ -45,7 +50,8 @@
     "precio": 0,
     "descripcion": "Completá la descripción",
     "stock": true,
-    "fotos": ["imagenes/productos/anillo-triple/1.jpg"]
+    "fotos": ["imagenes/productos/anillo-triple/1.jpg"],
+    "videos": []
   },
   {
     "nombre": "Anillo tulipán",
@@ -53,7 +59,8 @@
     "precio": 0,
     "descripcion": "Completá la descripción",
     "stock": true,
-    "fotos": ["imagenes/productos/anillo-tulipan/1.jpg", "imagenes/productos/anillo-tulipan/2.mp4"]
+    "fotos": ["imagenes/productos/anillo-tulipan/1.jpg"],
+    "videos": ["imagenes/productos/anillo-tulipan/2.mp4"]
   },
   {
     "nombre": "Collar tif",
@@ -61,7 +68,8 @@
     "precio": 0,
     "descripcion": "Completá la descripción",
     "stock": true,
-    "fotos": ["imagenes/productos/collar-tif/1.jpg", "imagenes/productos/collar-tif/2.jpg", "imagenes/productos/collar-tif/3.mp4"]
+    "fotos": ["imagenes/productos/collar-tif/1.jpg", "imagenes/productos/collar-tif/2.jpg"],
+    "videos": ["imagenes/productos/collar-tif/3.mp4"]
   },
   {
     "nombre": "Mini argollitas gold",
@@ -69,7 +77,8 @@
     "precio": 0,
     "descripcion": "Completá la descripción",
     "stock": true,
-    "fotos": ["imagenes/productos/mini-argollitas-gold/1.jpg", "imagenes/productos/mini-argollitas-gold/2.mp4"]
+    "fotos": ["imagenes/productos/mini-argollitas-gold/1.jpg"],
+    "videos": ["imagenes/productos/mini-argollitas-gold/2.mp4"]
   },
   {
     "nombre": "Pasante flor",
@@ -77,7 +86,8 @@
     "precio": 0,
     "descripcion": "Completá la descripción",
     "stock": true,
-    "fotos": ["imagenes/productos/pasante-flor/2.jpg", "imagenes/productos/pasante-flor/1.jpg"]
+    "fotos": ["imagenes/productos/pasante-flor/2.jpg", "imagenes/productos/pasante-flor/1.jpg"],
+    "videos": []
   },
   {
     "nombre": "Pulsera kali",
@@ -85,7 +95,8 @@
     "precio": 0,
     "descripcion": "Completá la descripción",
     "stock": true,
-    "fotos": ["imagenes/productos/pulsera-kali/1.jpg"]
+    "fotos": ["imagenes/productos/pulsera-kali/1.jpg"],
+    "videos": []
   },
   {
     "nombre": "Argollas rous",
@@ -93,7 +104,8 @@
     "precio": 0,
     "descripcion": "Completá la descripción",
     "stock": true,
-    "fotos": ["imagenes/productos/argollas-rous/1.jpg", "imagenes/productos/argollas-rous/2.jpg"]
+    "fotos": ["imagenes/productos/argollas-rous/1.jpg", "imagenes/productos/argollas-rous/2.jpg"],
+    "videos": []
   },
   {
     "nombre": "Cadena double",
@@ -101,7 +113,8 @@
     "precio": 0,
     "descripcion": "Acero 316L",
     "stock": true,
-    "fotos": ["imagenes/productos/cadena-double/1.jpg", "imagenes/productos/cadena-double/2.jpg"]
+    "fotos": ["imagenes/productos/cadena-double/1.jpg", "imagenes/productos/cadena-double/2.jpg"],
+    "videos": []
   },
   {
     "nombre": "Pasantes mariposa",
@@ -109,7 +122,8 @@
     "precio": 0,
     "descripcion": "Completá la descripción",
     "stock": true,
-    "fotos": ["imagenes/productos/pasantes-mariposa/1.jpg", "imagenes/productos/pasantes-mariposa/2.jpg", "imagenes/productos/pasantes-mariposa/3.mp4"]
+    "fotos": ["imagenes/productos/pasantes-mariposa/1.jpg", "imagenes/productos/pasantes-mariposa/2.jpg"],
+    "videos": ["imagenes/productos/pasantes-mariposa/3.mp4"]
   },
   {
     "nombre": "Anillo maxi corazón",
@@ -117,7 +131,8 @@
     "precio": 0,
     "descripcion": "Completá la descripción",
     "stock": true,
-    "fotos": ["imagenes/productos/anillo-maxi-corazon/1.jpg"]
+    "fotos": ["imagenes/productos/anillo-maxi-corazon/1.jpg"],
+    "videos": []
   },
   {
     "nombre": "Cristales chakras",
@@ -125,7 +140,8 @@
     "precio": 0,
     "descripcion": "Completá la descripción",
     "stock": true,
-    "fotos": ["imagenes/productos/cristales-chakras/1.jpg"]
+    "fotos": ["imagenes/productos/cristales-chakras/1.jpg"],
+    "videos": []
   },
   {
     "nombre": "Heart gold",
@@ -133,7 +149,8 @@
     "precio": 0,
     "descripcion": "Completá la descripción",
     "stock": true,
-    "fotos": ["imagenes/productos/heart-gold/1.jpg"]
+    "fotos": ["imagenes/productos/heart-gold/1.jpg"],
+    "videos": []
   },
   {
     "nombre": "Cadena clapton trenzada",
@@ -141,7 +158,8 @@
     "precio": 0,
     "descripcion": "Completá la descripción",
     "stock": true,
-    "fotos": ["imagenes/productos/cadena-clapton-trenzada/1.jpg"]
+    "fotos": ["imagenes/productos/cadena-clapton-trenzada/1.jpg"],
+    "videos": []
   },
   {
     "nombre": "Pasantes laurel",
@@ -149,6 +167,7 @@
     "precio": 0,
     "descripcion": "Completá la descripción",
     "stock": true,
-    "fotos": ["imagenes/productos/pasantes-laurel/1.mp4"]
+    "fotos": [],
+    "videos": ["imagenes/productos/pasantes-laurel/1.mp4"]
   }
 ]
