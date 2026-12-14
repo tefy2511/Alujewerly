@@ -3,6 +3,11 @@
 Catálogo estático (HTML + CSS + JavaScript) con carrito y envío del pedido por WhatsApp.
 No necesita instalar nada: se abre `index.html` con doble clic.
 
+## Sitios publicados
+
+- Netlify: <https://alujewelry.netlify.app> (link principal para los clientes)
+- GitHub Pages: <https://tefy2511.github.io/Alujewerly/> (respaldo, se publica solo con cada cambio en `main`)
+
 ## Estructura (MVC)
 
 ```
