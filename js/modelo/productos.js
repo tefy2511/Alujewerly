@@ -29,11 +29,13 @@ function carpetaDelProducto(nombre) {
 //   "imagenes/productos/x/1.jpg" -> se usa tal cual (rutas actuales)
 //   "https://..."                -> se usa tal cual
 function rutaDeMedio(producto, archivo) {
-  const ruta = String(archivo || "").trim();
+  // El panel a veces guarda la ruta con "/" adelante.
+  // Se lo sacamos para que funcione también en GitHub Pages,
+  // que vive en una subcarpeta (/Alujewerly/).
+  const ruta = String(archivo || "").trim().replace(/^\/(?!\/)/, "");
   if (!ruta) return "";
   if (
     ruta.startsWith("imagenes/") ||
-    ruta.startsWith("/") ||
     /^https?:\/\//i.test(ruta)
   ) {
     return ruta;
@@ -64,8 +66,13 @@ function prepararProductos(lista) {
     // stock: false  ->  se muestra "Sin stock" y no se puede agregar.
     datos.disponible = datos.stock !== false;
 
+    // En el panel las fotos y los videos están en dos listas
+    // separadas (así se ven bien las miniaturas). Acá se juntan
+    // en una sola: primero las fotos y después los videos.
     datos.fotos = Array.isArray(datos.fotos) ? datos.fotos : [];
+    datos.videos = Array.isArray(datos.videos) ? datos.videos : [];
     datos.imagenes = datos.fotos
+      .concat(datos.videos)
       .map(function (archivo) {
         return rutaDeMedio(datos, archivo);
       })
