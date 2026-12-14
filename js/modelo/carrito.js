@@ -139,16 +139,36 @@ class Carrito {
 
       const carrito = this;
 
-      this.items = guardado.filter(function (item) {
-        return (
-          item &&
-          typeof item.id === "string" &&
-          typeof item.cantidad === "number" &&
-          item.cantidad > 0 &&
+      this.items = guardado
+        .map(function (item) {
+          const valido =
+            item &&
+            typeof item.id === "string" &&
+            typeof item.cantidad === "number" &&
+            item.cantidad > 0;
+          if (!valido) return null;
+
+          // Si el producto existe y tiene stock, se recupera tal cual
+          if (carrito.estaDisponible(item.id)) {
+            return { id: item.id, cantidad: item.cantidad };
+          }
+
+          // Carritos viejos: los ids eran p0, p1, p2... (posición del producto).
+          // Se pasan al id nuevo para no perder lo que el cliente ya había elegido.
+          const idViejo = /^p(\d+)$/.exec(item.id);
+          if (idViejo) {
+            const candidato = carrito.productos[Number(idViejo[1])];
+            if (candidato && candidato.disponible !== false) {
+              return { id: candidato.id, cantidad: item.cantidad };
+            }
+          }
+
           // Si el producto ya no existe o quedó sin stock, no se recupera
-          carrito.estaDisponible(item.id)
-        );
-      });
+          return null;
+        })
+        .filter(function (item) {
+          return item !== null;
+        });
     } catch (error) {
       this.items = [];
     }
