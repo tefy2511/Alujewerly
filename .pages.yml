@@ -13,7 +13,7 @@ media:
     label: Fotos y videos
     icon: Image01
     input: imagenes/productos
-    output: imagenes/productos
+    output: /imagenes/productos
     categories: [image, video]
     rename: random
     maxsize: 25MB
@@ -62,10 +62,22 @@ content:
         description: "Destildá para mostrar **Sin stock** en el catálogo."
 
       - name: fotos
-        label: Fotos y videos
+        label: Fotos
         type: image
         options:
           media: fotos
           multiple:
             max: 10
-          extensions: [jpg, jpeg, png, webp, mp4, webm]
+          unique: true
+          extensions: [jpg, jpeg, png, webp]
+
+      - name: videos
+        label: Videos
+        type: file
+        description: Opcional. Se muestran después de las fotos.
+        options:
+          media: fotos
+          multiple:
+            max: 5
+          unique: true
+          categories: [video]
